@@ -591,40 +591,62 @@ footer .sig{font-family:Sora;font-weight:700;font-size:17px}
 #leaders .mgr .tm-s{margin-bottom:12px}
 @media(max-width:1100px){#leaders .team{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 -20px;padding:6px 20px 14px}#leaders .team::-webkit-scrollbar{display:none}#leaders .mgr{flex:0 0 150px;scroll-snap-align:start}}
 
-/* sites card */
+/* ===== Niqat ecosystem (مواقع نقاط) — adapted RTL from the niqatglobal preview ===== */
+.nq-k{display:inline-flex;align-items:center;gap:12px;color:#FF6600;font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin:0 0 18px;font-family:Sora,sans-serif;direction:ltr}
+.nq-k:before{content:"";width:28px;height:2px;background:#FF6600;display:block}
+.nq-h2{margin:0;font-size:clamp(30px,4.2vw,52px);line-height:1.25;letter-spacing:0;font-weight:700;color:#191919}
+.nq-h2 em{font-style:normal;color:#FF6600}
+.nq-eco{position:relative;overflow:hidden;background:#191919;border-radius:32px;padding:56px;color:#fff}
+.nq-eco:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.055) 1px,transparent 1px);background-size:48px 48px;animation:nqGrid 18s linear infinite;-webkit-mask-image:radial-gradient(ellipse 90% 70% at 15% 0%,#000 15%,transparent 70%);mask-image:radial-gradient(ellipse 90% 70% at 15% 0%,#000 15%,transparent 70%);pointer-events:none}
+.nq-eco:after{content:"";position:absolute;width:560px;height:560px;left:-200px;top:-300px;background:radial-gradient(circle,rgba(255,102,0,.32),transparent 65%);pointer-events:none}
+.nq-eco>*{position:relative;z-index:1}
+.nq-eco-hd{margin-bottom:40px}.nq-eco .nq-h2{color:#fff}.nq-eco-hd .sub{margin:16px 0 0;color:#A8A7A5;font-size:17px;max-width:560px;line-height:1.6}
+.nq-eco-g{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:16px}
+.nq-ei{position:relative;display:flex;flex-direction:column;gap:6px;min-height:230px;padding:28px;border-radius:24px;background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.09);color:#fff!important;text-decoration:none!important;overflow:hidden;transition:border-color .35s,background .35s,transform .35s cubic-bezier(.2,.8,.2,1)}
+.nq-ei:hover{border-color:#FF6600!important;background:rgba(255,102,0,.07);transform:translateY(-4px)}
+.nq-ei.ft{grid-row:span 2;min-height:476px;background:linear-gradient(160deg,rgba(255,102,0,.24),rgba(255,255,255,.03) 58%)}
+.nq-ei.wd{grid-column:span 2}
+.nq-ei .top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:auto;padding-bottom:22px}
+.nq-ei .ic{width:54px;height:54px;border-radius:16px;border:1px solid rgba(255,255,255,.16);display:flex;align-items:center;justify-content:center;background:rgba(25,25,25,.6);transition:border-color .35s}
+.nq-ei .ic svg{stroke:#fff;transition:stroke .35s}.nq-ei .ic svg>*{stroke-dasharray:1;stroke-dashoffset:0}
+.nq-ei:hover .ic{border-color:#FF6600}.nq-ei:hover .ic svg{stroke:#FF6600}.nq-ei:hover .ic svg>*{animation:nqRedraw .9s ease both}
+.nq-ei .ar{width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;transition:background .35s,transform .35s}.nq-ei .ar svg{stroke:#fff}
+.nq-ei:hover .ar{background:#FF6600;transform:rotate(45deg)}.nq-ei:hover .ar svg{stroke:#191919}
+.nq-ei .tg{font-family:Sora,sans-serif;font-size:12px;font-weight:600;letter-spacing:.16em;color:#FF6600;text-transform:uppercase}
+.nq-ei b{display:block;font-size:26px;font-weight:700;letter-spacing:0;color:#fff;line-height:1.15}.nq-ei.ft b{font-size:clamp(36px,3.8vw,52px)}
+.nq-ei small{display:block;direction:ltr;text-align:right;font-family:Sora,sans-serif;font-size:13px;color:#8C8B89;font-weight:500}
+.nq-ei em{display:block;font-style:normal;font-size:15px;line-height:1.55;color:#BDBCBA;margin-top:8px;max-width:420px}.nq-ei.ft em{font-size:17px}
+.nq-ei .deco{position:absolute;left:-20px;top:70px;width:min(62%,320px);pointer-events:none;opacity:.9}
+.nq-ei .deco path{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.6s cubic-bezier(.6,0,.2,1)}.nq-ei.in .deco path,.nq-r.in .nq-ei .deco path{stroke-dashoffset:0}
+.nq-appb{position:relative;overflow:hidden;margin-top:16px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);align-items:center;gap:24px;background:#FF6600;border-radius:24px;padding:42px 46px;min-height:250px}
+.nq-appb .tg{font-family:Sora,sans-serif;font-size:12px;font-weight:700;letter-spacing:.16em;color:#3a1a00;text-transform:uppercase}
+.nq-appb h3{margin:10px 0 0;font-size:clamp(28px,3vw,42px);font-weight:700;letter-spacing:0;color:#191919;line-height:1.1}.nq-appb p{margin:10px 0 0;color:#3a1a00;font-size:16px;max-width:460px;line-height:1.6}
+.nq-stores{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.nq-store{display:inline-flex;align-items:center;gap:12px;min-height:58px;padding:0 22px 0 18px;border-radius:16px;background:#191919;color:#fff!important;text-decoration:none!important;transition:transform .25s,box-shadow .25s}.nq-store:hover{transform:translateY(-2px);box-shadow:0 14px 26px -14px rgba(0,0,0,.6)}
+.nq-store span{display:flex;flex-direction:column;line-height:1.15;text-align:right}.nq-store small{font-size:10.5px;letter-spacing:.08em;opacity:.75;text-transform:uppercase}.nq-store b{font-size:17px;font-weight:700}
+.nq-store.soon{background:transparent;border:1.5px solid rgba(25,25,25,.35);color:#191919!important;cursor:default}.nq-store.soon:hover{transform:none;box-shadow:none}
+.nq-phone{justify-self:center;width:200px;margin:0 0 -170px;animation:nqPh 6s ease-in-out infinite}
+.nq-phone .pl{transform-origin:100px 102px;animation:nqPlay 2.4s ease-in-out infinite}.nq-phone .pb{animation:nqBar 6s linear infinite}
+.nq-r{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.nq-r.in{opacity:1;transform:none}
+@keyframes nqGrid{to{background-position:48px 48px,48px 48px}}
+@keyframes nqRedraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes nqPh{0%,100%{transform:rotate(-8deg) translateY(0)}50%{transform:rotate(-8deg) translateY(-12px)}}
+@keyframes nqPlay{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
+@keyframes nqBar{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+
+/* container + focus */
+
+.nq-eco *,.nq-eco *:before,.nq-eco *:after{box-sizing:border-box}
+.nq-eco{font-family:"Sora","Readex Pro",system-ui,sans-serif;text-align:right}
+.nq-ei:focus{outline:none}.nq-ei:focus-visible{outline:2px solid #FF6600;outline-offset:3px}
+/* responsive */
+@media (max-width:980px){.nq-eco{padding:44px 28px}.nq-eco-g{grid-template-columns:repeat(2,minmax(0,1fr))}.nq-ei.ft{grid-column:span 2;grid-row:auto;min-height:340px}.nq-appb{grid-template-columns:1fr;padding:36px 30px 0}.nq-phone{margin:0 auto -120px;width:180px}}
+@media (max-width:620px){.nq-eco-g{grid-template-columns:1fr}.nq-ei.ft .deco{width:150px;top:18px;left:70px;opacity:.35}.nq-ei.ft,.nq-ei.wd{grid-column:auto}.nq-ei.ft{min-height:300px}.nq-ei{min-height:200px;padding:24px}.nq-eco{padding:34px 18px;border-radius:26px}.nq-appb{padding:30px 22px 0}.nq-store{min-height:54px}}
+@media (prefers-reduced-motion:reduce){.nq-eco *,.nq-eco:before{animation:none!important;transition:none!important}.nq-r{opacity:1!important;transform:none!important}.nq-ei .deco path,.nq-phone .pb{stroke-dashoffset:0!important}}
 #sites{padding-top:96px;padding-bottom:96px}
-.sites{position:relative;overflow:hidden;border-radius:28px;padding:40px 36px 36px;color:#fff;background:radial-gradient(120% 150% at 100% 0%,#FF9A4D 0%,#FF6600 46%,#F05A00 100%);box-shadow:0 30px 60px -34px rgba(255,102,0,.9)}
-.sites::before{content:"";position:absolute;inset:8px;border-radius:22px;border:1px solid rgba(255,255,255,.28);pointer-events:none}
-.st-mark{position:absolute;top:-18px;left:-10px;width:200px;height:180px;background:#fff;opacity:.13;-webkit-mask:url(../assets/niqat-mark.png) center/contain no-repeat;mask:url(../assets/niqat-mark.png) center/contain no-repeat;animation:stfl 7s ease-in-out infinite;pointer-events:none}
-@keyframes stfl{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-14px) rotate(-6deg)}}
-.st-hd{position:relative;text-align:center;margin-bottom:28px}
-.st-k{display:inline-block;font:700 12px/1 Sora,sans-serif;letter-spacing:.16em;background:rgba(255,255,255,.92);color:#FF6600;border-radius:99px;padding:7px 14px}
-.st-hd h2{margin:14px 0 8px;font-size:clamp(28px,3.6vw,42px);line-height:1.2;font-weight:700;color:#fff}
-.st-hd h2{white-space:nowrap}
-.st-hd p{margin:0;font-size:17px;color:rgba(255,255,255,.92)}
-.st-grid{position:relative;display:grid;grid-template-columns:1.45fr repeat(3,minmax(0,1fr));gap:16px}
-.st{position:relative;display:flex;flex-direction:column;background:#fff;color:#191919;text-decoration:none;border-radius:20px;padding:22px 20px 20px;box-shadow:0 18px 36px -24px rgba(0,0,0,.45);transition:transform .3s var(--ease),box-shadow .3s}
-.st:hover{transform:translateY(-6px);box-shadow:0 0 0 2px #191919,0 26px 46px -24px rgba(0,0,0,.55)}
-.st-ic{width:52px;height:52px;border-radius:16px;background:#FFE0CC;color:#FF6600;display:grid;place-items:center;margin-bottom:14px;transition:background .3s,color .3s}
-.st-ic svg{width:26px;height:26px}
-.st:hover .st-ic{background:#FF6600;color:#fff}
-.st-ar{position:absolute;top:18px;left:18px;font:700 18px/1 Sora,sans-serif;color:#FF6600;transition:transform .3s var(--ease)}
-.st:hover .st-ar{transform:translate(-3px,-3px)}
-.st h3{margin:0;font-size:19px;font-weight:800}
-.st small{font-size:12.5px;font-weight:700;color:#FF6600;direction:ltr;text-align:right;margin:2px 0 8px}
-.st p{margin:0;font-size:14.5px;line-height:1.7;color:#4f4f4f}
-.st-main:hover{transform:none;box-shadow:0 18px 36px -24px rgba(0,0,0,.45)}
-.st-main:hover .st-ic{background:#FFE0CC;color:#FF6600}
-.st-badges{display:flex;gap:6px;margin:12px 0 0}
-.st-badges span{font:700 11.5px/1 Sora,sans-serif;background:#F4F3F1;border:1px solid #E2DFDA;border-radius:99px;padding:5px 10px;color:#191919}
-.st-btns{display:flex;gap:8px;margin-top:auto;padding-top:14px}
-.sb{flex:1;min-width:0;white-space:nowrap;text-align:center;text-decoration:none;font:600 12.5px/1 "Sora","Readex Pro",sans-serif;padding:11px 6px;border-radius:12px;background:#fff;color:#191919;box-shadow:0 0 0 1.5px #191919;transition:background .2s,color .2s,transform .2s}
-.sb:hover{transform:translateY(-2px);background:#191919;color:#fff}
-.sb-o{background:#FF6600;color:#fff;box-shadow:none}.sb-o:hover{background:#E85C00;color:#fff}
-.sb-off{background:#ECEBE9;color:#808080;box-shadow:none;cursor:default}.sb-off:hover{transform:none;background:#ECEBE9;color:#808080}
-@media(max-width:1100px){.st-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.st-main{grid-column:1/-1}.st-main .st-btns{max-width:520px}}
-@media(max-width:640px){.st-hd h2{font-size:clamp(21px,6.4vw,28px)}.st-hd p{font-size:15px}#sites{padding-top:64px;padding-bottom:64px}.sites{padding:30px 16px 18px;border-radius:24px}.st-grid{gap:10px}.st{padding:16px 14px}.st-ic{width:44px;height:44px;border-radius:14px;margin-bottom:10px}.st-ic svg{width:22px;height:22px}.st h3{font-size:16px}.st p{font-size:13px;line-height:1.65}.st-ar{top:14px;left:14px}}
-@media(max-width:640px){.st-grid{grid-template-columns:1fr 1fr}.st-main{grid-column:1/-1}.st-grid>.st:last-child{grid-column:1/-1}.sb{font-size:12px;padding:10px 8px}}
+@media(max-width:640px){#sites{padding-top:64px;padding-bottom:64px}}
+.nq-ei b.ar-t,.nq-ei .en{font-family:Sora,sans-serif}
 
 #reviews .quotes{display:none}
 </style>
@@ -909,20 +931,15 @@ footer .sig{font-family:Sora;font-weight:700;font-size:17px}
   </div>
 </section>
 
-<!-- =============== SITES (مواقع نقاط) =============== -->
+<!-- =============== SITES (مواقع نقاط — ecosystem) =============== -->
 <section class="sec gray" id="sites" data-ch="2">
-  <div class="wrap">
-    <div class="sites rv">
-      <span class="st-mark" aria-hidden="true"></span>
-      <div class="st-hd">
-        <span class="st-k en">NIQAT ONLINE</span>
-        <h2>مواقع نقاط <span>على الإنترنت</span></h2>
-        <p>كل خدمات نقاط أونلاين، ادخل على اللي يناسبك.</p>
-      </div>
-      <div class="st-grid"><div class="st st-main rv"><span class="st-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><h3>منصّة نقاط</h3><small class="en">niqatglobal.com</small><p>منصّة التعلّم: الدبلومات والكورسات والمكتبات، والمحاضرات اللايف والتسجيلات، على الموقع أو من تطبيق الموبايل.</p><div class="st-badges"><span class="en">40K+ تحميل</span><span class="en">★ 4.7</span></div><div class="st-btns"><a class="sb sb-o" href="https://www.niqatglobal.com/" target="_blank" rel="noopener">الموقع ↗</a><a class="sb" href="https://play.google.com/store/apps/details?id=com.niqatglobal5569.learners" target="_blank" rel="noopener"><span class="en">Google Play</span></a><span class="sb sb-off"><span class="en">iOS</span> قريبًا</span></div></div><a class="st rv" href="https://catalog.niqat.com/" target="_blank" rel="noopener"><span class="st-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/><path d="M9 8h7M9 12h5"/></svg></span><span class="st-ar" aria-hidden="true">↗</span><h3>كتالوجات نقاط</h3><small class="en">catalog.niqat.com</small><p>تفاصيل كل دبلومة ومكتبة وخدمة: المحتوى والشهادات وطريقة الدراسة.</p></a><a class="st rv" href="https://www.niqatwork.com/" target="_blank" rel="noopener"><span class="st-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M8 7V5.5A2.5 2.5 0 0 1 10.5 3h3A2.5 2.5 0 0 1 16 5.5V7M3 13h18"/></svg></span><span class="st-ar" aria-hidden="true">↗</span><h3><span class="en">Niqat Work</span></h3><small class="en">niqatwork.com</small><p>دليل للشركات بكفاءات <span class="en">BIM</span> معتمدة من خريجي نقاط، جاهزة للتوظيف.</p></a><a class="st rv" href="https://niqathelp.com/" target="_blank" rel="noopener"><span class="st-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13v-1a8 8 0 0 1 16 0v1"/><rect x="3" y="13" width="4" height="6" rx="1.5"/><rect x="17" y="13" width="4" height="6" rx="1.5"/><path d="M19 19a3 3 0 0 1-3 3h-3"/></svg></span><span class="st-ar" aria-hidden="true">↗</span><h3><span class="en">Niqat Help</span></h3><small class="en">niqathelp.com</small><p>الدعم الفني للمتدربين: جلسات فردية مع +40 مساعد في 20 مجال، لحد ما المشكلة تتحل.</p></a></div>
-    </div>
-  </div>
+  <div class="wrap"><div class="nq-eco">
+    <div class="nq-eco-hd nq-r"><p class="nq-k">Niqat · Ecosystem</p><h2 class="nq-h2">كل مواقع نقاط. <em>في مكان واحد.</em></h2><p class="sub">اتعلّم، واتوظّف، واحجز جلسة مع خبير، ولاقي دبلومتك الجاية — كل مواقع نقاط متوصّلة ببعض.</p></div>
+    <div class="nq-eco-g nq-r"><a class="nq-ei ft" href="https://www.niqatglobal.com/" target="_blank" rel="noopener"><svg class="deco" viewBox="0 0 320 300" fill="none" stroke="rgba(255,102,0,.55)" stroke-width="1.4" aria-hidden="true"><path pathLength="1" d="M60 230 160 285 260 230 260 95 160 40 60 95z"></path><path pathLength="1" d="M60 95 160 150 260 95M160 150V285"></path><path pathLength="1" d="M60 140 160 195 260 140M60 185 160 240 260 185"></path><path pathLength="1" d="M110 67V257M210 67V257" stroke="rgba(255,255,255,.18)"></path><path pathLength="1" d="M160 40V10M150 18h20" stroke="rgba(255,255,255,.35)"></path></svg><span class="top"><span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle pathLength="1" cx="12" cy="12" r="9"></circle><path pathLength="1" d="M3 12h18M12 3c2.5 2.7 2.5 15.3 0 18M12 3c-2.5 2.7-2.5 15.3 0 18"></path></svg></span><span class="ar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#191919" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg></span></span><span class="tg">Learning platform</span><b>منصّة نقاط</b><small>niqatglobal.com</small><em>منصّة التعلّم: كل الدبلومات والكورسات والمكتبات، والمحاضرات اللايف والتسجيلات، وحساب المتدرب كله في مكان واحد.</em></a><a class="nq-ei " href="https://www.work.niqat.com" target="_blank" rel="noopener"><span class="top"><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect pathLength="1" x="3" y="7" width="18" height="13" rx="2"></rect><path pathLength="1" d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"></path></svg></span><span class="ar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#191919" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg></span></span><span class="tg">Careers</span><b><span class="en">Niqat Work</span></b><small>work.niqat.com</small><em>وظّف أو اتوظّف: منصّة كفاءات <span class="en">BIM</span> المعتمدة من خريجي نقاط.</em></a><a class="nq-ei " href="https://www.clinic.niqat.com" target="_blank" rel="noopener"><span class="top"><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect pathLength="1" x="3" y="4" width="18" height="17" rx="2"></rect><path pathLength="1" d="M8 2v4M16 2v4M3 10h18M12 13v5M9.5 15.5h5"></path></svg></span><span class="ar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#191919" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg></span></span><span class="tg">Expert sessions</span><b><span class="en">Niqat Clinic</span></b><small>clinic.niqat.com</small><em>احجز جلسة فردية مع خبراء نقاط.</em></a><a class="nq-ei " href="https://catalog.niqat.com/home" target="_blank" rel="noopener"><span class="top"><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path pathLength="1" d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v17H6.5A2.5 2.5 0 0 0 4 21.5z"></path><path pathLength="1" d="M4 19.5V4.5M9 7h7M9 11h5"></path></svg></span><span class="ar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#191919" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg></span></span><span class="tg">Programs</span><b>كتالوجات نقاط</b><small>catalog.niqat.com</small><em>كل دبلومة ومكتبة وكورس: المحتوى والمواعيد والشهادات بالتفصيل.</em></a><a class="nq-ei " href="https://niqathelp.com/" target="_blank" rel="noopener"><span class="top"><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path pathLength="1" d="M4 13v-1a8 8 0 0 1 16 0v1"></path><rect pathLength="1" x="3" y="13" width="4" height="6" rx="1.5"></rect><rect pathLength="1" x="17" y="13" width="4" height="6" rx="1.5"></rect><path pathLength="1" d="M19 19a3 3 0 0 1-3 3h-3"></path></svg></span><span class="ar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#191919" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg></span></span><span class="tg">Support</span><b><span class="en">Niqat Help</span></b><small>niqathelp.com</small><em>الدعم الفني للمتدربين: جلسات فردية مع +40 مساعد في 20 مجال.</em></a></div>
+    <div class="nq-appb nq-r"><div><span class="tg">The Niqat app</span><h3>دبلوماتك في جيبك.</h3><p>تابع كل المحاضرات اللايف والمسجّلة، ونزّل ملفاتك، وتابع تقدّمك من أي مكان.</p><div class="nq-stores"><a class="nq-store" href="https://play.google.com/store/apps/details?id=com.niqatglobal5569.learners" target="_blank" rel="noopener"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .5.5.8.9.6l15.3-8.8c.4-.3.4-.9 0-1.2L4.9 2.6c-.4-.2-.9.1-.9.6z" fill="#FF6600"></path></svg><span><small>Get it on</small><b>Google Play</b></span></a><div class="nq-store soon" aria-disabled="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="#191919" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.8-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.6s-2.5-1-2.5-3.7zM14.2 5.6c.6-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4z"></path></svg><span><small>App Store</small><b>Coming soon</b></span></div></div></div><svg class="nq-phone" viewBox="0 0 200 400" aria-hidden="true"><rect x="6" y="6" width="188" height="388" rx="34" fill="#191919"></rect><rect x="18" y="20" width="164" height="360" rx="24" fill="#fff"></rect><rect x="76" y="28" width="48" height="10" rx="5" fill="#191919"></rect><rect x="32" y="54" width="136" height="96" rx="12" fill="#FFE0CC"></rect><g class="pl"><circle cx="100" cy="102" r="20" fill="#FF6600"></circle><path d="M94 92v20l16-10z" fill="#191919"></path></g><path d="M32 164H168" stroke="#ECEBE9" stroke-width="4" stroke-linecap="round"></path><path class="pb" pathLength="1" d="M32 164H168" stroke="#FF6600" stroke-width="4" stroke-linecap="round" stroke-dasharray="1" stroke-dashoffset="1"></path><rect x="32" y="182" width="98" height="9" rx="4.5" fill="#191919"></rect><rect x="32" y="198" width="66" height="7" rx="3.5" fill="#BDBCBA"></rect><rect x="32" y="226" width="136" height="34" rx="10" fill="#F6F5F3"></rect><rect x="40" y="234" width="18" height="18" rx="5" fill="#FF6600"></rect><rect x="66" y="236" width="74" height="6" rx="3" fill="#191919"></rect><rect x="66" y="246" width="44" height="5" rx="2.5" fill="#BDBCBA"></rect><rect x="32" y="270" width="136" height="34" rx="10" fill="#F6F5F3"></rect><rect x="40" y="278" width="18" height="18" rx="5" fill="#FFE0CC"></rect><rect x="66" y="280" width="60" height="6" rx="3" fill="#191919"></rect><rect x="66" y="290" width="44" height="5" rx="2.5" fill="#BDBCBA"></rect><rect x="32" y="314" width="136" height="34" rx="10" fill="#F6F5F3"></rect><rect x="40" y="322" width="18" height="18" rx="5" fill="#FFE0CC"></rect><rect x="66" y="324" width="82" height="6" rx="3" fill="#191919"></rect><rect x="66" y="334" width="44" height="5" rx="2.5" fill="#BDBCBA"></rect></svg></div>
+  </div></div>
 </section>
+<script>(function(){var els=[].slice.call(document.querySelectorAll('#sites .nq-r'));if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.15});els.forEach(function(e){io.observe(e)});})();</script>
 
 <!-- =============== CHAPTER 3 =============== -->
 <div class="chapter gray" id="ch3" data-ch="3"><div class="wrap"><span class="cn en rv">03</span><div class="rv"><small class="en">CHAPTER THREE</small><b>كيف نعمل</b><p>المنهجية، ومشروع التطبيق، والدعم الذي يرافق المتدرب في كل خطوة.</p></div></div></div>
