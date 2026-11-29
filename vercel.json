@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "routes": [
+    {
+      "src": "/(?!assets/|soon\\.html)(.*)",
+      "has": [{ "type": "host", "value": "www.niqat.com" }],
+      "dest": "/soon.html"
+    },
+    {
+      "src": "/(?!assets/|soon\\.html)(.*)",
+      "has": [{ "type": "host", "value": "niqat.com" }],
+      "dest": "/soon.html"
+    }
+  ]
+}
